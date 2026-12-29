@@ -8,7 +8,9 @@
 
 <p>If you see this line, that means your latest changes are automatically deployed into production by CodePipeline!</p>
 
-<p> This is second try to see if CodePipeline worked</p>
+<p> This is the second try to see if CodePipeline works</p>
+
+<p> This is the third try, hope it works</p>
 </body>
 
 </html>
